@@ -6,7 +6,7 @@ publishedAt: 2026-07-12T23:00:00Z
 cover: /assets/uploads/7d8872f6-e00f-4705-9108-ae828b6f36d1-1.png
 youtubeId: xmA4LqfuGbI
 featured: false
-draft: false
+draft: true
 ---
 ### **לאחר חופשה ארוכה, תומר חזר לאולפן חדשות הגג עם עדכון מיוחד מפיקוד תומר, שדרוג למשרדים, פתיחת אתר החדשות החדש והצבעה שתכריע אחת ולתמיד מי הגואט האמיתי של הקהילה**
 
